@@ -1,0 +1,132 @@
+/* ===== RESET ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ===== VARIABLES ===== */
+
+:root {
+    --primary: rgb(10, 61, 97);
+    --secondary: #003f88;
+    --bg: #f4f6fb;
+    --white: #ffffff;
+    --shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+
+/* ===== BODY ===== */
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: var(--bg);
+}
+
+
+/* HEADER */
+
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 9999;
+    background: var(--primary);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.head {
+    background-color: linear-gradient(135deg, var(--primary), var(--secondary));
+    border: 0.2px solid rgb(171, 164, 164);
+    text-align: center;
+    padding: 2rem;
+}
+
+
+/* ===== MAIN ===== */
+
+main {
+    padding: 2rem;
+}
+
+
+/* ===== CONTAINER ===== */
+
+.containerss {
+    display: flex;
+    justify-content: center;
+}
+
+
+/* ===== CARD ===== */
+
+.cardss {
+    width: 100%;
+    max-width: 1200px;
+    background: var(--white);
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    padding: 1rem;
+    overflow-x: auto;
+}
+
+
+/* ===== TABLE ===== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+thead {
+    background: var(--primary);
+    color: white;
+}
+
+th,
+td {
+    padding: 12px;
+}
+
+
+/* ===== ROW STYLE ===== */
+
+tbody tr {
+    border-bottom: 1px solid #eee;
+    transition: 0.3s;
+}
+
+tbody tr:hover {
+    background: #e6f0ff;
+    transform: scale(1.01);
+}
+
+
+/* FOOTER */
+
+.footer {
+    background: var(--primary);
+    color: #fff;
+    padding: 50px 2%;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+}
+
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 768px) {
+    th,
+    td {
+        font-size: 0.85rem;
+        padding: 8px;
+    }
+}
